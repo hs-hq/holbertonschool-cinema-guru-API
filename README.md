@@ -1,5 +1,34 @@
 # Holberton School Cinema Guru API
-This is a simple movies API dedicated for Holberton School React Project Holberton School Cinema Guru
+
+This is a simple movies API dedicated for Holberton School React Project Holberton School Cinema Guru. The React Cinema Guru client should use **function components and hooks** only — **class components are not allowed**.
+
+## Setting up the backend
+
+### Install Docker
+
+Install Docker for your system: [Get Docker](https://docs.docker.com/get-docker/).
+
+### Install Docker Compose
+
+Docker Desktop includes Compose ([Docker Desktop](https://www.docker.com/products/docker-desktop/)). On Linux, see [Install Docker Compose](https://docs.docker.com/compose/install/).
+
+### Before you start
+
+Ensure the Docker daemon is running (`docker info` should succeed).
+
+### Run the API with Docker Compose
+
+From the project root:
+
+```bash
+docker compose up --build
+```
+
+(Legacy CLI: `docker-compose up --build`.)
+
+The API is served at **http://localhost:8000**. PostgreSQL is on port **5432** (see `docker-compose.yml` for credentials).
+
+---
 
 ## Response Codes 
 ### Response Codes
